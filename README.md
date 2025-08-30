@@ -1,2 +1,2 @@
 # web-developer
-for demo web development skills
+for demo web development skills.
